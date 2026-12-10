@@ -1,34 +1,154 @@
+/* ==============================
+   PALETA DE COLORES
+================================= */
+:root {
+    --color-background: #F8F8F5;
+    --color-primary: #90A1A9;
+    --color-secondary: #536D78;
+    --color-accent: #C6AD8B;
+    --color-text: #28343A;
+    --color-white: #FFFFFF;
+}
+
+/* ==============================
+   ESTILOS GENERALES
+================================= */
 html {
     font-size: 62.5%;
 }
 
 body {
-    background-color: #90A1A9;
-    color: #28343A;
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: 'Manrope', sans-serif;
+    font-size: 1.6rem;
     font-weight: 400;
+    line-height: 1.6;
 }
 
-nav a {
-    color: #28343A;
-    text-decoration: none;
-}
-
-nav ul {
-    list-style: none;
-}
-
-h1, h2, h3 {
+/* ==============================
+   JERARQUÍA TIPOGRÁFICA
+================================= */
+h1,
+h2,
+h3 {
+    line-height: 1.2;
     font-weight: 700;
 }
 
-a{
-    font-weight: 400;
+h1 {
+    font-size: 3.6rem;
+}
+
+h2 {
+    font-size: 2.8rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 2rem;
+    font-weight: 600;
 }
 
 p {
+    font-size: 1.6rem;
+    font-weight: 400;
+}
+
+/* ==============================
+   ENCABEZADO Y NAVEGACIÓN
+================================= */
+.site-header {
+    background-color: var(--color-primary);
+    padding: 2rem 4%;
+}
+
+.site-header img {
+    max-width: 12rem;
+    height: auto;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    color: var(--color-text);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--color-white);
+}
+
+/* ==============================
+   CONTENIDO PRINCIPAL
+================================= */
+main {
+    padding: 4rem 6%;
+}
+
+.hero {
+    background-color: var(--color-primary);
+    padding: 3rem;
+    border-radius: 1.2rem;
+}
+
+figure {
+    margin: 2rem 0;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+figcaption {
+    margin-top: 0.8rem;
+    font-size: 1.3rem;
+}
+
+/* ==============================
+   PIE DE PÁGINA
+================================= */
+.site-footer {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    padding: 2.5rem 4%;
+}
+
+.site-footer nav a {
+    color: var(--color-white);
     font-weight: 500;
 }
 
-button {
-    font-weight: 600;
+/* ==============================
+   AJUSTES RESPONSIVE
+================================= */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2.8rem;
+    }
+
+    h2 {
+        font-size: 2.3rem;
+    }
+
+    .site-header,
+    main {
+        padding: 2rem;
+    }
+
+    nav ul {
+        gap: 1.2rem;
+    }
 }
